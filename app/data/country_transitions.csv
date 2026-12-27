@@ -1,0 +1,347 @@
+country,from,to,customers,lost
+Avustralya,Gelişenler,Riskteki değerliler,1,0
+Avustralya,Riskteki değerliler,Şampiyonlar,1,0
+Avustralya,Sadıklar,2. yılda yok,1,1
+Avustralya,Sadıklar,Riskteki değerliler,1,0
+Avustralya,Tek siparişliler,2. yılda yok,3,3
+Avustralya,Tek siparişliler,Uykudakiler,2,0
+Avustralya,Uykudakiler,2. yılda yok,2,2
+Avustralya,Uykudakiler,Uykudakiler,1,0
+Avustralya,Şampiyonlar,Sadıklar,1,0
+Avustralya,Şampiyonlar,Şampiyonlar,1,0
+Avusturya,Gelişenler,Uykudakiler,1,0
+Avusturya,Sadıklar,2. yılda yok,1,1
+Avusturya,Sadıklar,Gelişenler,1,0
+Avusturya,Sadıklar,Sadıklar,2,0
+Avusturya,Sadıklar,Tek siparişliler,1,0
+Avusturya,Uykudakiler,2. yılda yok,1,1
+Avusturya,Uykudakiler,Uykudakiler,1,0
+Avusturya,Yeni gelen,Riskteki değerliler,1,0
+Avusturya,Yeni gelen,Uykudakiler,2,0
+Bahreyn,Tek siparişliler,Uykudakiler,1,0
+Bahreyn,Uykudakiler,Uykudakiler,1,0
+Belçika,Gelişenler,2. yılda yok,1,1
+Belçika,Gelişenler,Riskteki değerliler,1,0
+Belçika,Gelişenler,Uykudakiler,1,0
+Belçika,Gelişenler,Şampiyonlar,1,0
+Belçika,Riskteki değerliler,Şampiyonlar,1,0
+Belçika,Sadıklar,Sadıklar,1,0
+Belçika,Sadıklar,Uykudakiler,1,0
+Belçika,Sadıklar,Şampiyonlar,2,0
+Belçika,Tek siparişliler,2. yılda yok,2,2
+Belçika,Uykudakiler,2. yılda yok,1,1
+Belçika,Uykudakiler,Uykudakiler,2,0
+Belçika,Uykudakiler,Şampiyonlar,1,0
+Belçika,Yeni gelen,Gelişenler,1,0
+Belçika,Yeni gelen,Riskteki değerliler,1,0
+Belçika,Yeni gelen,Sadıklar,3,0
+Belçika,Yeni gelen,Uykudakiler,3,0
+Belçika,Yeni gelen,Şampiyonlar,3,0
+Belçika,Şampiyonlar,Şampiyonlar,1,0
+Brezilya,Uykudakiler,2. yılda yok,1,1
+Brezilya,Yeni gelen,Riskteki değerliler,1,0
+Kanada,Sadıklar,2. yılda yok,1,1
+Kanada,Yeni gelen,Riskteki değerliler,1,0
+Kanada,Yeni gelen,Uykudakiler,3,0
+Manş Adaları,Gelişenler,2. yılda yok,1,1
+Manş Adaları,Gelişenler,Riskteki değerliler,1,0
+Manş Adaları,Riskteki değerliler,2. yılda yok,3,3
+Manş Adaları,Riskteki değerliler,Riskteki değerliler,2,0
+Manş Adaları,Sadıklar,Riskteki değerliler,2,0
+Manş Adaları,Uykudakiler,2. yılda yok,1,1
+Manş Adaları,Yeni gelen,Sadıklar,2,0
+Manş Adaları,Şampiyonlar,Sadıklar,1,0
+Kıbrıs,Gelişenler,Uykudakiler,1,0
+Kıbrıs,Riskteki değerliler,2. yılda yok,1,1
+Kıbrıs,Riskteki değerliler,Riskteki değerliler,1,0
+Kıbrıs,Riskteki değerliler,Tek siparişliler,1,0
+Kıbrıs,Sadıklar,Sadıklar,1,0
+Kıbrıs,Uykudakiler,2. yılda yok,2,2
+Kıbrıs,Uykudakiler,Sadıklar,1,0
+Kıbrıs,Yeni gelen,Tek siparişliler,1,0
+Kıbrıs,Yeni gelen,Uykudakiler,1,0
+Çekya,Yeni gelen,Gelişenler,1,0
+Danimarka,Gelişenler,Gelişenler,1,0
+Danimarka,Riskteki değerliler,2. yılda yok,1,1
+Danimarka,Sadıklar,Riskteki değerliler,2,0
+Danimarka,Sadıklar,Sadıklar,1,0
+Danimarka,Uykudakiler,Tek siparişliler,1,0
+Danimarka,Yeni gelen,Riskteki değerliler,1,0
+Danimarka,Yeni gelen,Sadıklar,1,0
+Danimarka,Yeni gelen,Tek siparişliler,1,0
+Danimarka,Şampiyonlar,Sadıklar,1,0
+İrlanda,Şampiyonlar,Riskteki değerliler,1,0
+İrlanda,Şampiyonlar,Şampiyonlar,2,0
+Avrupa Topluluğu,Yeni gelen,Riskteki değerliler,1,0
+Finlandiya,Gelişenler,Tek siparişliler,1,0
+Finlandiya,Riskteki değerliler,Tek siparişliler,1,0
+Finlandiya,Riskteki değerliler,Şampiyonlar,1,0
+Finlandiya,Sadıklar,Uykudakiler,1,0
+Finlandiya,Uykudakiler,2. yılda yok,1,1
+Finlandiya,Uykudakiler,Riskteki değerliler,1,0
+Finlandiya,Yeni gelen,Gelişenler,1,0
+Finlandiya,Yeni gelen,Riskteki değerliler,1,0
+Finlandiya,Yeni gelen,Sadıklar,1,0
+Finlandiya,Yeni gelen,Tek siparişliler,2,0
+Finlandiya,Yeni gelen,Şampiyonlar,2,0
+Fransa,Gelişenler,Uykudakiler,2,0
+Fransa,Gelişenler,Şampiyonlar,3,0
+Fransa,Riskteki değerliler,Şampiyonlar,3,0
+Fransa,Sadıklar,Gelişenler,2,0
+Fransa,Sadıklar,Sadıklar,2,0
+Fransa,Sadıklar,Uykudakiler,1,0
+Fransa,Sadıklar,Şampiyonlar,4,0
+Fransa,Tek siparişliler,2. yılda yok,3,3
+Fransa,Tek siparişliler,Gelişenler,1,0
+Fransa,Tek siparişliler,Riskteki değerliler,1,0
+Fransa,Tek siparişliler,Sadıklar,1,0
+Fransa,Tek siparişliler,Uykudakiler,2,0
+Fransa,Uykudakiler,2. yılda yok,5,5
+Fransa,Uykudakiler,Sadıklar,1,0
+Fransa,Uykudakiler,Uykudakiler,2,0
+Fransa,Yeni gelen,Gelişenler,3,0
+Fransa,Yeni gelen,Riskteki değerliler,2,0
+Fransa,Yeni gelen,Sadıklar,10,0
+Fransa,Yeni gelen,Tek siparişliler,9,0
+Fransa,Yeni gelen,Uykudakiler,19,0
+Fransa,Yeni gelen,Şampiyonlar,3,0
+Fransa,Şampiyonlar,Riskteki değerliler,2,0
+Fransa,Şampiyonlar,Sadıklar,2,0
+Fransa,Şampiyonlar,Şampiyonlar,10,0
+Almanya,Gelişenler,Gelişenler,1,0
+Almanya,Gelişenler,Riskteki değerliler,1,0
+Almanya,Gelişenler,Uykudakiler,1,0
+Almanya,Net cirosu sıfır veya eksi,Riskteki değerliler,1,0
+Almanya,Riskteki değerliler,2. yılda yok,2,2
+Almanya,Riskteki değerliler,Riskteki değerliler,1,0
+Almanya,Riskteki değerliler,Tek siparişliler,1,0
+Almanya,Riskteki değerliler,Uykudakiler,3,0
+Almanya,Riskteki değerliler,Şampiyonlar,1,0
+Almanya,Sadıklar,2. yılda yok,1,1
+Almanya,Sadıklar,Riskteki değerliler,2,0
+Almanya,Sadıklar,Sadıklar,3,0
+Almanya,Sadıklar,Uykudakiler,3,0
+Almanya,Sadıklar,Şampiyonlar,3,0
+Almanya,Tek siparişliler,2. yılda yok,2,2
+Almanya,Tek siparişliler,Gelişenler,3,0
+Almanya,Tek siparişliler,Riskteki değerliler,1,0
+Almanya,Tek siparişliler,Tek siparişliler,1,0
+Almanya,Uykudakiler,2. yılda yok,8,8
+Almanya,Uykudakiler,Riskteki değerliler,1,0
+Almanya,Uykudakiler,Sadıklar,1,0
+Almanya,Uykudakiler,Tek siparişliler,1,0
+Almanya,Uykudakiler,Uykudakiler,5,0
+Almanya,Uykudakiler,Şampiyonlar,1,0
+Almanya,Yeni gelen,Gelişenler,10,0
+Almanya,Yeni gelen,Riskteki değerliler,5,0
+Almanya,Yeni gelen,Sadıklar,4,0
+Almanya,Yeni gelen,Tek siparişliler,6,0
+Almanya,Yeni gelen,Uykudakiler,8,0
+Almanya,Yeni gelen,Şampiyonlar,6,0
+Almanya,Şampiyonlar,Riskteki değerliler,1,0
+Almanya,Şampiyonlar,Sadıklar,1,0
+Almanya,Şampiyonlar,Uykudakiler,1,0
+Almanya,Şampiyonlar,Şampiyonlar,16,0
+Yunanistan,Riskteki değerliler,Riskteki değerliler,1,0
+Yunanistan,Tek siparişliler,2. yılda yok,1,1
+Yunanistan,Uykudakiler,Uykudakiler,1,0
+Yunanistan,Yeni gelen,Tek siparişliler,1,0
+Yunanistan,Şampiyonlar,Uykudakiler,1,0
+İzlanda,Sadıklar,Şampiyonlar,1,0
+İsrail,Riskteki değerliler,Riskteki değerliler,1,0
+İsrail,Tek siparişliler,Net cirosu sıfır veya eksi,1,1
+İsrail,Yeni gelen,Gelişenler,1,0
+İsrail,Yeni gelen,Riskteki değerliler,1,0
+İtalya,Gelişenler,Gelişenler,1,0
+İtalya,Gelişenler,Uykudakiler,1,0
+İtalya,Sadıklar,2. yılda yok,1,1
+İtalya,Sadıklar,Sadıklar,1,0
+İtalya,Sadıklar,Tek siparişliler,2,0
+İtalya,Tek siparişliler,2. yılda yok,2,2
+İtalya,Uykudakiler,2. yılda yok,1,1
+İtalya,Uykudakiler,Riskteki değerliler,1,0
+İtalya,Yeni gelen,Tek siparişliler,3,0
+İtalya,Yeni gelen,Uykudakiler,1,0
+İtalya,Yeni gelen,Şampiyonlar,2,0
+İtalya,Şampiyonlar,Sadıklar,1,0
+Japonya,Riskteki değerliler,Riskteki değerliler,1,0
+Japonya,Tek siparişliler,Sadıklar,1,0
+Japonya,Tek siparişliler,Uykudakiler,1,0
+Japonya,Uykudakiler,2. yılda yok,2,2
+Japonya,Yeni gelen,Riskteki değerliler,1,0
+Japonya,Yeni gelen,Tek siparişliler,1,0
+Japonya,Yeni gelen,Uykudakiler,1,0
+Japonya,Yeni gelen,Şampiyonlar,1,0
+Japonya,Şampiyonlar,Net cirosu sıfır veya eksi,1,0
+Kore,Net cirosu sıfır veya eksi,2. yılda yok,1,1
+Kore,Tek siparişliler,2. yılda yok,1,1
+Lübnan,Yeni gelen,Riskteki değerliler,1,0
+Litvanya,Şampiyonlar,2. yılda yok,1,1
+Malta,Riskteki değerliler,Uykudakiler,1,0
+Malta,Yeni gelen,Şampiyonlar,1,0
+Hollanda,Gelişenler,Sadıklar,1,0
+Hollanda,Gelişenler,Şampiyonlar,1,0
+Hollanda,Riskteki değerliler,2. yılda yok,4,4
+Hollanda,Riskteki değerliler,Uykudakiler,1,0
+Hollanda,Sadıklar,2. yılda yok,1,1
+Hollanda,Tek siparişliler,2. yılda yok,1,1
+Hollanda,Tek siparişliler,Gelişenler,1,0
+Hollanda,Tek siparişliler,Uykudakiler,1,0
+Hollanda,Uykudakiler,2. yılda yok,7,7
+Hollanda,Uykudakiler,Tek siparişliler,1,0
+Hollanda,Şampiyonlar,2. yılda yok,1,1
+Hollanda,Şampiyonlar,Sadıklar,1,0
+Hollanda,Şampiyonlar,Şampiyonlar,1,0
+Nijerya,Uykudakiler,2. yılda yok,1,1
+Norveç,Gelişenler,Sadıklar,1,0
+Norveç,Tek siparişliler,2. yılda yok,1,1
+Norveç,Yeni gelen,Riskteki değerliler,1,0
+Norveç,Yeni gelen,Sadıklar,3,0
+Norveç,Yeni gelen,Tek siparişliler,1,0
+Norveç,Yeni gelen,Uykudakiler,2,0
+Norveç,Yeni gelen,Şampiyonlar,1,0
+Norveç,Şampiyonlar,Şampiyonlar,1,0
+Polonya,Gelişenler,Sadıklar,1,0
+Polonya,Yeni gelen,Uykudakiler,4,0
+Polonya,Şampiyonlar,Sadıklar,1,0
+Portekiz,Gelişenler,Gelişenler,1,0
+Portekiz,Gelişenler,Net cirosu sıfır veya eksi,1,1
+Portekiz,Gelişenler,Uykudakiler,2,0
+Portekiz,Riskteki değerliler,Riskteki değerliler,1,0
+Portekiz,Riskteki değerliler,Tek siparişliler,1,0
+Portekiz,Sadıklar,Sadıklar,1,0
+Portekiz,Sadıklar,Şampiyonlar,1,0
+Portekiz,Uykudakiler,2. yılda yok,3,3
+Portekiz,Uykudakiler,Uykudakiler,4,0
+Portekiz,Yeni gelen,Gelişenler,1,0
+Portekiz,Yeni gelen,Sadıklar,1,0
+Portekiz,Yeni gelen,Tek siparişliler,2,0
+Portekiz,Yeni gelen,Şampiyonlar,2,0
+Portekiz,Şampiyonlar,Şampiyonlar,1,0
+Güney Afrika,Uykudakiler,2. yılda yok,1,1
+Güney Afrika,Yeni gelen,Tek siparişliler,1,0
+Suudi Arabistan,Yeni gelen,Uykudakiler,1,0
+Singapur,Riskteki değerliler,Sadıklar,1,0
+İspanya,Gelişenler,2. yılda yok,1,1
+İspanya,Gelişenler,Sadıklar,2,0
+İspanya,Gelişenler,Uykudakiler,1,0
+İspanya,Riskteki değerliler,Sadıklar,1,0
+İspanya,Riskteki değerliler,Uykudakiler,1,0
+İspanya,Riskteki değerliler,Şampiyonlar,1,0
+İspanya,Sadıklar,Net cirosu sıfır veya eksi,1,0
+İspanya,Tek siparişliler,Tek siparişliler,2,0
+İspanya,Uykudakiler,2. yılda yok,6,6
+İspanya,Uykudakiler,Riskteki değerliler,1,0
+İspanya,Uykudakiler,Uykudakiler,1,0
+İspanya,Yeni gelen,Gelişenler,4,0
+İspanya,Yeni gelen,Riskteki değerliler,2,0
+İspanya,Yeni gelen,Sadıklar,1,0
+İspanya,Yeni gelen,Tek siparişliler,3,0
+İspanya,Yeni gelen,Uykudakiler,4,0
+İspanya,Yeni gelen,Şampiyonlar,1,0
+İspanya,Şampiyonlar,Şampiyonlar,2,0
+İsveç,Riskteki değerliler,2. yılda yok,2,2
+İsveç,Sadıklar,2. yılda yok,1,1
+İsveç,Sadıklar,Şampiyonlar,2,0
+İsveç,Tek siparişliler,2. yılda yok,3,3
+İsveç,Uykudakiler,2. yılda yok,4,4
+İsveç,Uykudakiler,Tek siparişliler,1,0
+İsveç,Uykudakiler,Uykudakiler,1,0
+İsveç,Yeni gelen,Gelişenler,1,0
+İsveç,Yeni gelen,Uykudakiler,2,0
+İsveç,Şampiyonlar,Şampiyonlar,1,0
+İsviçre,Gelişenler,2. yılda yok,1,1
+İsviçre,Gelişenler,Uykudakiler,1,0
+İsviçre,Riskteki değerliler,Riskteki değerliler,2,0
+İsviçre,Riskteki değerliler,Şampiyonlar,1,0
+İsviçre,Sadıklar,Riskteki değerliler,2,0
+İsviçre,Sadıklar,Tek siparişliler,1,0
+İsviçre,Sadıklar,Uykudakiler,1,0
+İsviçre,Tek siparişliler,Tek siparişliler,1,0
+İsviçre,Uykudakiler,Riskteki değerliler,1,0
+İsviçre,Uykudakiler,Uykudakiler,1,0
+İsviçre,Yeni gelen,Gelişenler,1,0
+İsviçre,Yeni gelen,Riskteki değerliler,2,0
+İsviçre,Yeni gelen,Sadıklar,1,0
+İsviçre,Yeni gelen,Tek siparişliler,2,0
+İsviçre,Yeni gelen,Uykudakiler,2,0
+İsviçre,Şampiyonlar,Sadıklar,1,0
+İsviçre,Şampiyonlar,Uykudakiler,1,0
+Tayland,Riskteki değerliler,2. yılda yok,1,1
+ABD,Net cirosu sıfır veya eksi,2. yılda yok,1,1
+ABD,Riskteki değerliler,2. yılda yok,1,1
+ABD,Sadıklar,Uykudakiler,1,0
+ABD,Uykudakiler,2. yılda yok,2,2
+ABD,Yeni gelen,Net cirosu sıfır veya eksi,2,0
+ABD,Yeni gelen,Sadıklar,1,0
+Birleşik Arap Emirlikleri,Riskteki değerliler,2. yılda yok,1,1
+Birleşik Arap Emirlikleri,Sadıklar,Uykudakiler,1,0
+Birleşik Arap Emirlikleri,Tek siparişliler,Riskteki değerliler,1,0
+Birleşik Arap Emirlikleri,Uykudakiler,2. yılda yok,1,1
+Birleşik Krallık,Gelişenler,2. yılda yok,166,166
+Birleşik Krallık,Gelişenler,Gelişenler,64,0
+Birleşik Krallık,Gelişenler,Net cirosu sıfır veya eksi,7,6
+Birleşik Krallık,Gelişenler,Riskteki değerliler,18,0
+Birleşik Krallık,Gelişenler,Sadıklar,30,0
+Birleşik Krallık,Gelişenler,Tek siparişliler,58,0
+Birleşik Krallık,Gelişenler,Uykudakiler,130,0
+Birleşik Krallık,Gelişenler,Şampiyonlar,40,0
+Birleşik Krallık,Net cirosu sıfır veya eksi,2. yılda yok,23,5
+Birleşik Krallık,Net cirosu sıfır veya eksi,Gelişenler,1,0
+Birleşik Krallık,Net cirosu sıfır veya eksi,Riskteki değerliler,1,0
+Birleşik Krallık,Net cirosu sıfır veya eksi,Sadıklar,1,0
+Birleşik Krallık,Net cirosu sıfır veya eksi,Tek siparişliler,1,0
+Birleşik Krallık,Net cirosu sıfır veya eksi,Uykudakiler,3,0
+Birleşik Krallık,Riskteki değerliler,2. yılda yok,132,132
+Birleşik Krallık,Riskteki değerliler,Gelişenler,14,0
+Birleşik Krallık,Riskteki değerliler,Net cirosu sıfır veya eksi,3,1
+Birleşik Krallık,Riskteki değerliler,Riskteki değerliler,58,0
+Birleşik Krallık,Riskteki değerliler,Sadıklar,37,0
+Birleşik Krallık,Riskteki değerliler,Tek siparişliler,15,0
+Birleşik Krallık,Riskteki değerliler,Uykudakiler,65,0
+Birleşik Krallık,Riskteki değerliler,Şampiyonlar,41,0
+Birleşik Krallık,Sadıklar,2. yılda yok,116,116
+Birleşik Krallık,Sadıklar,Gelişenler,46,0
+Birleşik Krallık,Sadıklar,Net cirosu sıfır veya eksi,3,1
+Birleşik Krallık,Sadıklar,Riskteki değerliler,53,0
+Birleşik Krallık,Sadıklar,Sadıklar,92,0
+Birleşik Krallık,Sadıklar,Tek siparişliler,19,0
+Birleşik Krallık,Sadıklar,Uykudakiler,111,0
+Birleşik Krallık,Sadıklar,Şampiyonlar,95,0
+Birleşik Krallık,Tek siparişliler,2. yılda yok,241,241
+Birleşik Krallık,Tek siparişliler,Gelişenler,47,0
+Birleşik Krallık,Tek siparişliler,Net cirosu sıfır veya eksi,9,9
+Birleşik Krallık,Tek siparişliler,Riskteki değerliler,14,0
+Birleşik Krallık,Tek siparişliler,Sadıklar,23,0
+Birleşik Krallık,Tek siparişliler,Tek siparişliler,52,0
+Birleşik Krallık,Tek siparişliler,Uykudakiler,72,0
+Birleşik Krallık,Tek siparişliler,Şampiyonlar,18,0
+Birleşik Krallık,Uykudakiler,2. yılda yok,713,713
+Birleşik Krallık,Uykudakiler,Gelişenler,68,0
+Birleşik Krallık,Uykudakiler,Net cirosu sıfır veya eksi,2,2
+Birleşik Krallık,Uykudakiler,Riskteki değerliler,32,0
+Birleşik Krallık,Uykudakiler,Sadıklar,33,0
+Birleşik Krallık,Uykudakiler,Tek siparişliler,66,0
+Birleşik Krallık,Uykudakiler,Uykudakiler,245,0
+Birleşik Krallık,Uykudakiler,Şampiyonlar,25,0
+Birleşik Krallık,Yeni gelen,Gelişenler,221,0
+Birleşik Krallık,Yeni gelen,Net cirosu sıfır veya eksi,7,0
+Birleşik Krallık,Yeni gelen,Riskteki değerliler,83,0
+Birleşik Krallık,Yeni gelen,Sadıklar,153,0
+Birleşik Krallık,Yeni gelen,Tek siparişliler,254,0
+Birleşik Krallık,Yeni gelen,Uykudakiler,505,0
+Birleşik Krallık,Yeni gelen,Şampiyonlar,169,0
+Birleşik Krallık,Şampiyonlar,2. yılda yok,43,43
+Birleşik Krallık,Şampiyonlar,Gelişenler,51,0
+Birleşik Krallık,Şampiyonlar,Net cirosu sıfır veya eksi,3,3
+Birleşik Krallık,Şampiyonlar,Riskteki değerliler,80,0
+Birleşik Krallık,Şampiyonlar,Sadıklar,134,0
+Birleşik Krallık,Şampiyonlar,Tek siparişliler,22,0
+Birleşik Krallık,Şampiyonlar,Uykudakiler,78,0
+Birleşik Krallık,Şampiyonlar,Şampiyonlar,400,0
+Belirtilmemiş,Riskteki değerliler,Riskteki değerliler,1,0
+Belirtilmemiş,Tek siparişliler,2. yılda yok,1,1
+Belirtilmemiş,Uykudakiler,2. yılda yok,1,1
+Belirtilmemiş,Uykudakiler,Uykudakiler,1,0
+Belirtilmemiş,Yeni gelen,Uykudakiler,2,0
+Batı Hint Adaları,Uykudakiler,2. yılda yok,1,1

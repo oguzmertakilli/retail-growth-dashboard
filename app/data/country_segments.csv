@@ -1,0 +1,253 @@
+segment,customers,revenue,median_basket,year,country
+Şampiyonlar,2,23546.86,365.75,1,Avustralya
+Sadıklar,2,2986.9,446.54,1,Avustralya
+Gelişenler,1,794.15,408.425,1,Avustralya
+Tek siparişliler,5,1252.28,258.9,1,Avustralya
+Riskteki değerliler,1,1120.45,560.225,1,Avustralya
+Uykudakiler,3,472.11,202.56,1,Avustralya
+Şampiyonlar,2,126418.84,825.92,2,Avustralya
+Sadıklar,1,5953.14,473.625,2,Avustralya
+Riskteki değerliler,2,3343.56,442.05,2,Avustralya
+Uykudakiler,3,1138.89,115.375,2,Avustralya
+Sadıklar,5,7712.69,674.27,1,Avusturya
+Gelişenler,1,444.94,222.47,1,Avusturya
+Uykudakiler,2,1251.2,304.295,1,Avusturya
+Sadıklar,2,3850.13,923.58,2,Avusturya
+Gelişenler,1,928.06,464.03,2,Avusturya
+Tek siparişliler,1,622.93,622.93,2,Avusturya
+Riskteki değerliler,1,1157.88,1182.08,2,Avusturya
+Uykudakiler,4,1600.14,164.42,2,Avusturya
+Tek siparişliler,1,317.76,317.76,1,Bahreyn
+Uykudakiler,1,488.21,488.21,1,Bahreyn
+Uykudakiler,2,548.4,274.2,2,Bahreyn
+Şampiyonlar,1,1868.64,299.91,1,Belçika
+Sadıklar,4,6360.5,269.93,1,Belçika
+Gelişenler,4,3027.13,322.48,1,Belçika
+Tek siparişliler,2,1718.7,859.35,1,Belçika
+Riskteki değerliler,1,4747.44,1285.245,1,Belçika
+Uykudakiler,4,1844.83,280.4,1,Belçika
+Şampiyonlar,9,22570.24,301.56,2,Belçika
+Sadıklar,4,6940.67,314.57,2,Belçika
+Gelişenler,1,673.89,341.095,2,Belçika
+Riskteki değerliler,2,2650.96,273.05,2,Belçika
+Uykudakiler,7,2650.54,388.62,2,Belçika
+Uykudakiler,1,268.27,268.27,1,Brezilya
+Riskteki değerliler,1,1143.6,1143.6,2,Brezilya
+Sadıklar,1,1216.66,608.33,1,Kanada
+Riskteki değerliler,1,2389.1,1194.55,2,Kanada
+Uykudakiler,3,726.34,140.54,2,Kanada
+Şampiyonlar,1,4261.04,1017.465,1,Manş Adaları
+Sadıklar,2,6387.4,810.775,1,Manş Adaları
+Gelişenler,2,1148.36,439.83,1,Manş Adaları
+Riskteki değerliler,5,8533.47,885.0,1,Manş Adaları
+Uykudakiler,1,909.5,919.7,1,Manş Adaları
+Sadıklar,3,10599.73,622.84,2,Manş Adaları
+Riskteki değerliler,5,9023.03,1062.1,2,Manş Adaları
+Sadıklar,1,1708.67,345.6,1,Kıbrıs
+Gelişenler,1,524.65,262.325,1,Kıbrıs
+Riskteki değerliler,3,6774.5,500.61,1,Kıbrıs
+Uykudakiler,3,1952.56,402.96,1,Kıbrıs
+Sadıklar,2,9671.22,1023.855,2,Kıbrıs
+Tek siparişliler,2,1061.28,530.64,2,Kıbrıs
+Riskteki değerliler,1,2339.86,236.4,2,Kıbrıs
+Uykudakiler,2,475.74,237.87,2,Kıbrıs
+Gelişenler,1,671.72,393.37,2,Çekya
+Şampiyonlar,1,3541.11,894.0,1,Danimarka
+Sadıklar,3,9125.65,748.0,1,Danimarka
+Gelişenler,1,903.87,451.935,1,Danimarka
+Riskteki değerliler,1,30392.46,6866.3,1,Danimarka
+Uykudakiler,1,555.66,555.66,1,Danimarka
+Sadıklar,3,6612.13,905.52,2,Danimarka
+Gelişenler,1,314.16,174.405,2,Danimarka
+Tek siparişliler,2,542.6,271.3,2,Danimarka
+Riskteki değerliler,3,10168.81,420.86,2,Danimarka
+Şampiyonlar,3,320742.83,735.125,1,İrlanda
+Şampiyonlar,2,237726.66,648.48,2,İrlanda
+Riskteki değerliler,1,4278.46,1054.955,2,İrlanda
+Riskteki değerliler,1,1150.75,387.05,2,Avrupa Topluluğu
+Sadıklar,1,1469.04,734.52,1,Finlandiya
+Gelişenler,1,524.08,271.94,1,Finlandiya
+Riskteki değerliler,2,3839.93,559.08,1,Finlandiya
+Uykudakiler,2,953.07,277.15,1,Finlandiya
+Şampiyonlar,3,12498.72,298.8,2,Finlandiya
+Sadıklar,1,1030.88,515.44,2,Finlandiya
+Gelişenler,1,375.42,188.75,2,Finlandiya
+Tek siparişliler,4,1219.53,317.515,2,Finlandiya
+Riskteki değerliler,2,2827.63,327.0,2,Finlandiya
+Uykudakiler,1,351.36,175.68,2,Finlandiya
+Şampiyonlar,14,83047.8,417.09,1,Fransa
+Sadıklar,9,12832.77,410.91,1,Fransa
+Gelişenler,5,2739.53,197.95,1,Fransa
+Tek siparişliler,8,2219.71,191.595,1,Fransa
+Riskteki değerliler,3,9630.62,669.32,1,Fransa
+Uykudakiler,8,3182.25,200.05,1,Fransa
+Şampiyonlar,23,110258.59,404.84,2,Fransa
+Sadıklar,16,34368.32,260.23,2,Fransa
+Gelişenler,6,3296.26,247.975,2,Fransa
+Tek siparişliler,9,6368.96,313.83,2,Fransa
+Riskteki değerliler,5,11893.28,329.32,2,Fransa
+Uykudakiler,26,9646.15,225.9,2,Fransa
+Şampiyonlar,19,118088.28,414.14,1,Almanya
+Sadıklar,12,31212.52,487.43,1,Almanya
+Gelişenler,3,1130.16,121.96,1,Almanya
+Tek siparişliler,7,2380.92,380.0,1,Almanya
+Riskteki değerliler,8,14565.711,494.31,1,Almanya
+Uykudakiler,17,7636.1,312.705,1,Almanya
+Net cirosu sıfır veya eksi,1,-7.9,,1,Almanya
+Şampiyonlar,27,134921.92,344.7,2,Almanya
+Sadıklar,9,15245.83,381.6,2,Almanya
+Gelişenler,14,6811.4,218.925,2,Almanya
+Tek siparişliler,9,3925.25,473.2,2,Almanya
+Riskteki değerliler,13,26082.18,422.8,2,Almanya
+Uykudakiler,21,9053.09,283.05,2,Almanya
+Şampiyonlar,1,3548.52,622.22,1,Yunanistan
+Tek siparişliler,1,3065.77,3084.02,1,Yunanistan
+Riskteki değerliler,1,6781.8,1747.34,1,Yunanistan
+Uykudakiler,1,227.93,227.93,1,Yunanistan
+Tek siparişliler,1,545.99,545.99,2,Yunanistan
+Riskteki değerliler,1,2661.24,2661.24,2,Yunanistan
+Uykudakiler,2,1218.29,387.31,2,Yunanistan
+Sadıklar,1,1323.32,661.66,1,İzlanda
+Şampiyonlar,1,3598.21,530.15,2,İzlanda
+Tek siparişliler,1,1248.42,1248.42,1,İsrail
+Riskteki değerliler,1,1950.98,1950.98,1,İsrail
+Gelişenler,1,138.03,69.015,2,İsrail
+Riskteki değerliler,2,7083.66,1430.75,2,İsrail
+Net cirosu sıfır veya eksi,1,-227.44,,2,İsrail
+Şampiyonlar,1,1654.29,295.2,1,İtalya
+Sadıklar,4,7571.72,770.205,1,İtalya
+Gelişenler,2,1287.55,321.6,1,İtalya
+Tek siparişliler,2,965.74,504.22,1,İtalya
+Uykudakiler,2,1430.88,580.08,1,İtalya
+Şampiyonlar,2,3515.94,279.8,2,İtalya
+Sadıklar,2,5569.58,285.0,2,İtalya
+Gelişenler,1,841.52,433.925,2,İtalya
+Tek siparişliler,5,3302.94,317.82,2,İtalya
+Riskteki değerliler,1,1017.68,1017.68,2,İtalya
+Uykudakiler,2,647.55,323.775,2,İtalya
+Şampiyonlar,1,4411.9,617.5,1,Japonya
+Tek siparişliler,2,1853.97,926.985,1,Japonya
+Riskteki değerliler,1,1630.0,1895.0,1,Japonya
+Uykudakiler,2,754.34,219.35,1,Japonya
+Şampiyonlar,1,21024.01,3639.89,2,Japonya
+Sadıklar,1,6977.04,1718.4,2,Japonya
+Tek siparişliler,1,229.64,229.64,2,Japonya
+Riskteki değerliler,2,4362.19,698.51,2,Japonya
+Uykudakiler,2,286.08,143.04,2,Japonya
+Net cirosu sıfır veya eksi,1,-1573.65,17.55,2,Japonya
+Tek siparişliler,1,949.82,949.82,1,Kore
+Net cirosu sıfır veya eksi,1,0.0,168.69,1,Kore
+Riskteki değerliler,1,1693.88,1693.88,2,Lübnan
+Şampiyonlar,1,4892.68,791.53,1,Litvanya
+Riskteki değerliler,1,2686.75,1343.375,1,Malta
+Şampiyonlar,1,1074.97,230.965,2,Malta
+Uykudakiler,1,905.5,905.5,2,Malta
+Şampiyonlar,3,241433.85,1290.72,1,Hollanda
+Sadıklar,1,656.83,131.68,1,Hollanda
+Gelişenler,2,1118.53,162.41,1,Hollanda
+Tek siparişliler,3,1621.86,380.52,1,Hollanda
+Riskteki değerliler,5,7603.08,279.0,1,Hollanda
+Uykudakiler,8,2931.87,248.865,1,Hollanda
+Şampiyonlar,2,279817.86,1244.16,2,Hollanda
+Sadıklar,2,2104.67,140.65,2,Hollanda
+Gelişenler,1,418.66,143.1,2,Hollanda
+Tek siparişliler,1,76.85,76.85,2,Hollanda
+Uykudakiler,2,677.5,346.25,2,Hollanda
+Uykudakiler,1,112.57,112.57,1,Nijerya
+Şampiyonlar,1,7205.39,1867.98,1,Norveç
+Gelişenler,1,343.8,171.9,1,Norveç
+Tek siparişliler,1,1993.34,1993.34,1,Norveç
+Şampiyonlar,2,13674.21,1097.65,2,Norveç
+Sadıklar,4,9525.04,291.375,2,Norveç
+Tek siparişliler,1,216.4,216.4,2,Norveç
+Riskteki değerliler,1,4366.78,4366.78,2,Norveç
+Uykudakiler,2,723.41,361.705,2,Norveç
+Şampiyonlar,1,2166.24,527.44,1,Polonya
+Gelişenler,1,696.89,271.27,1,Polonya
+Sadıklar,2,4927.52,327.49,2,Polonya
+Uykudakiler,4,1677.46,257.265,2,Polonya
+Şampiyonlar,1,1888.72,331.71,1,Portekiz
+Sadıklar,2,5743.05,842.72,1,Portekiz
+Gelişenler,4,1664.63,208.1,1,Portekiz
+Riskteki değerliler,2,5567.06,1095.95,1,Portekiz
+Uykudakiler,7,3264.41,347.33,1,Portekiz
+Şampiyonlar,4,12837.73,391.61,2,Portekiz
+Sadıklar,2,4189.95,481.46,2,Portekiz
+Gelişenler,2,1214.66,259.65,2,Portekiz
+Tek siparişliler,3,1589.37,518.42,2,Portekiz
+Riskteki değerliler,1,2791.59,1395.795,2,Portekiz
+Uykudakiler,6,2588.34,344.54,2,Portekiz
+Net cirosu sıfır veya eksi,1,-59.85,,2,Portekiz
+Uykudakiler,1,931.43,931.43,1,Güney Afrika
+Tek siparişliler,1,1002.31,1002.31,2,Güney Afrika
+Uykudakiler,1,131.17,145.92,2,Suudi Arabistan
+Riskteki değerliler,1,4037.77,746.125,1,Singapur
+Sadıklar,1,9120.39,2085.905,2,Singapur
+Şampiyonlar,2,14066.83,574.495,1,İspanya
+Sadıklar,1,4098.96,4098.96,1,İspanya
+Gelişenler,4,1476.67,174.72,1,İspanya
+Tek siparişliler,2,569.58,289.04,1,İspanya
+Riskteki değerliler,3,9072.21,517.32,1,İspanya
+Uykudakiler,8,3599.61,374.645,1,İspanya
+Şampiyonlar,4,31495.48,859.65,2,İspanya
+Sadıklar,4,6311.01,170.74,2,İspanya
+Gelişenler,4,2767.17,290.81,2,İspanya
+Tek siparişliler,5,1250.56,316.7,2,İspanya
+Riskteki değerliler,3,5081.33,562.8,2,İspanya
+Uykudakiler,7,3056.67,168.0,2,İspanya
+Net cirosu sıfır veya eksi,1,0.0,3528.34,2,İspanya
+Şampiyonlar,1,2158.2,201.0,1,İsveç
+Sadıklar,3,18127.92,751.11,1,İsveç
+Tek siparişliler,3,1760.17,612.94,1,İsveç
+Riskteki değerliler,2,23800.63,823.595,1,İsveç
+Uykudakiler,6,2821.44,277.4,1,İsveç
+Şampiyonlar,3,33140.34,360.88,2,İsveç
+Gelişenler,1,739.02,263.41,2,İsveç
+Tek siparişliler,1,511.69,511.69,2,İsveç
+Uykudakiler,3,785.86,273.86,2,İsveç
+Şampiyonlar,2,5548.69,391.55,1,İsviçre
+Sadıklar,4,16919.53,507.24,1,İsviçre
+Gelişenler,2,1098.24,349.08,1,İsviçre
+Tek siparişliler,1,11229.99,11229.99,1,İsviçre
+Riskteki değerliler,3,6550.5,1169.465,1,İsviçre
+Uykudakiler,2,674.91,376.53,1,İsviçre
+Şampiyonlar,1,8893.52,2388.31,2,İsviçre
+Sadıklar,2,5298.24,626.185,2,İsviçre
+Gelişenler,1,406.16,212.635,2,İsviçre
+Tek siparişliler,4,9519.86,1481.81,2,İsviçre
+Riskteki değerliler,7,24314.64,668.51,2,İsviçre
+Uykudakiler,6,3786.13,359.28,2,İsviçre
+Riskteki değerliler,1,3070.54,1535.27,1,Tayland
+Sadıklar,1,1942.02,507.25,1,ABD
+Riskteki değerliler,1,1570.68,324.51,1,ABD
+Uykudakiler,2,596.07,298.035,1,ABD
+Net cirosu sıfır veya eksi,1,0.0,132.8,1,ABD
+Sadıklar,1,1346.97,673.485,2,ABD
+Uykudakiler,1,383.95,383.95,2,ABD
+Net cirosu sıfır veya eksi,2,0.0,924.735,2,ABD
+Sadıklar,1,3791.18,871.95,1,Birleşik Arap Emirlikleri
+Tek siparişliler,1,1445.69,1445.69,1,Birleşik Arap Emirlikleri
+Riskteki değerliler,1,1185.02,1201.52,1,Birleşik Arap Emirlikleri
+Uykudakiler,1,479.54,479.54,1,Birleşik Arap Emirlikleri
+Riskteki değerliler,1,975.54,975.54,2,Birleşik Arap Emirlikleri
+Uykudakiler,1,889.24,889.24,2,Birleşik Arap Emirlikleri
+Şampiyonlar,811,4302773.986,315.085,1,Birleşik Krallık
+Sadıklar,535,983181.622,286.84,1,Birleşik Krallık
+Gelişenler,513,274261.001,209.435,1,Birleşik Krallık
+Tek siparişliler,476,155319.3,259.81,1,Birleşik Krallık
+Riskteki değerliler,365,747461.742,317.29,1,Birleşik Krallık
+Uykudakiler,1184,393011.452,206.86,1,Birleşik Krallık
+Net cirosu sıfır veya eksi,30,-761.2,295.09,1,Birleşik Krallık
+Şampiyonlar,788,4178931.89,311.5,2,Birleşik Krallık
+Sadıklar,503,920551.761,301.845,2,Birleşik Krallık
+Gelişenler,512,264899.66,202.875,2,Birleşik Krallık
+Tek siparişliler,487,156661.49,243.94,2,Birleşik Krallık
+Riskteki değerliler,339,578120.451,316.8,2,Birleşik Krallık
+Uykudakiler,1209,409493.611,207.5,2,Birleşik Krallık
+Net cirosu sıfır veya eksi,34,-2455.82,113.78,2,Birleşik Krallık
+Tek siparişliler,1,300.93,300.93,1,Belirtilmemiş
+Riskteki değerliler,1,4580.33,1189.94,1,Belirtilmemiş
+Uykudakiler,2,1055.12,252.52,1,Belirtilmemiş
+Riskteki değerliler,1,1038.46,519.23,2,Belirtilmemiş
+Uykudakiler,3,1628.61,265.515,2,Belirtilmemiş
+Uykudakiler,1,536.41,536.41,1,Batı Hint Adaları

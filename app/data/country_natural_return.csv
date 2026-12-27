@@ -1,0 +1,159 @@
+segment,customers,returned,rate,mean_basket,country
+Şampiyonlar,2,2,1.0,5087.4616,Avustralya
+Sadıklar,2,0,0.0,430.3,Avustralya
+Gelişenler,1,1,1.0,,Avustralya
+Tek siparişliler,5,1,0.2,,Avustralya
+Riskteki değerliler,1,1,1.0,557.26,Avustralya
+Uykudakiler,3,1,0.33333333,196.64,Avustralya
+Sadıklar,5,0,0.0,774.058,Avusturya
+Gelişenler,1,0,0.0,464.03,Avusturya
+Tek siparişliler,0,0,,622.93,Avusturya
+Riskteki değerliler,0,0,,1182.08,Avusturya
+Uykudakiler,2,1,0.5,266.69,Avusturya
+Tek siparişliler,1,0,0.0,,Bahreyn
+Uykudakiler,1,0,0.0,274.2,Bahreyn
+Şampiyonlar,1,1,1.0,361.5551,Belçika
+Sadıklar,4,2,0.5,536.6015,Belçika
+Gelişenler,4,1,0.25,341.095,Belçika
+Tek siparişliler,2,0,0.0,,Belçika
+Riskteki değerliler,1,0,0.0,295.8011,Belçika
+Uykudakiler,4,0,0.0,331.5612,Belçika
+Riskteki değerliler,0,0,,1143.6,Brezilya
+Uykudakiler,1,0,0.0,,Brezilya
+Sadıklar,1,0,0.0,,Kanada
+Riskteki değerliler,0,0,,1194.55,Kanada
+Uykudakiler,0,0,,242.1133,Kanada
+Şampiyonlar,1,0,0.0,,Manş Adaları
+Sadıklar,2,1,0.5,708.2387,Manş Adaları
+Gelişenler,2,0,0.0,,Manş Adaları
+Riskteki değerliler,5,0,0.0,1007.8144,Manş Adaları
+Uykudakiler,1,0,0.0,,Manş Adaları
+Sadıklar,1,1,1.0,1224.7838,Kıbrıs
+Gelişenler,1,1,1.0,,Kıbrıs
+Tek siparişliler,0,0,,530.64,Kıbrıs
+Riskteki değerliler,3,0,0.0,467.972,Kıbrıs
+Uykudakiler,3,1,0.33333333,237.87,Kıbrıs
+Gelişenler,0,0,,393.37,Çekya
+Şampiyonlar,1,0,0.0,,Danimarka
+Sadıklar,3,0,0.0,963.8114,Danimarka
+Gelişenler,1,0,0.0,174.405,Danimarka
+Tek siparişliler,0,0,,271.3,Danimarka
+Riskteki değerliler,1,0,0.0,1271.1013,Danimarka
+Uykudakiler,1,0,0.0,,Danimarka
+Şampiyonlar,3,3,1.0,1012.0351,İrlanda
+Riskteki değerliler,0,0,,1072.8025,İrlanda
+Riskteki değerliler,0,0,,386.4167,Avrupa Topluluğu
+Şampiyonlar,0,0,,501.5192,Finlandiya
+Sadıklar,1,0,0.0,515.44,Finlandiya
+Gelişenler,1,0,0.0,188.75,Finlandiya
+Tek siparişliler,0,0,,304.8825,Finlandiya
+Riskteki değerliler,2,1,0.5,565.526,Finlandiya
+Uykudakiler,2,1,0.5,175.68,Finlandiya
+Şampiyonlar,14,12,0.85714286,507.2102,Fransa
+Sadıklar,9,3,0.33333333,534.9748,Fransa
+Gelişenler,5,4,0.8,243.2471,Fransa
+Tek siparişliler,8,3,0.375,721.9344,Fransa
+Riskteki değerliler,3,2,0.66666667,500.0512,Fransa
+Uykudakiler,8,2,0.25,278.9086,Fransa
+Şampiyonlar,19,17,0.89473684,474.7847,Almanya
+Sadıklar,12,4,0.33333333,470.8958,Almanya
+Gelişenler,3,2,0.66666667,229.5644,Almanya
+Tek siparişliler,7,2,0.28571429,441.6833,Almanya
+Riskteki değerliler,8,3,0.375,799.7942,Almanya
+Uykudakiler,17,1,0.05882353,305.3197,Almanya
+Net cirosu sıfır veya eksi,1,0,0.0,,Almanya
+Şampiyonlar,1,0,0.0,,Yunanistan
+Tek siparişliler,1,0,0.0,545.99,Yunanistan
+Riskteki değerliler,1,1,1.0,2661.24,Yunanistan
+Uykudakiler,1,0,0.0,406.0967,Yunanistan
+Şampiyonlar,0,0,,599.7017,İzlanda
+Sadıklar,1,1,1.0,,İzlanda
+Gelişenler,0,0,,69.015,İsrail
+Tek siparişliler,1,0,0.0,,İsrail
+Riskteki değerliler,1,0,0.0,2361.22,İsrail
+Şampiyonlar,1,1,1.0,307.8223,İtalya
+Sadıklar,4,1,0.25,510.0664,İtalya
+Gelişenler,2,1,0.5,433.925,İtalya
+Tek siparişliler,2,0,0.0,660.588,İtalya
+Riskteki değerliler,0,0,,1017.68,İtalya
+Uykudakiler,2,0,0.0,323.775,İtalya
+Şampiyonlar,1,0,0.0,3571.565,Japonya
+Sadıklar,0,0,,2325.68,Japonya
+Tek siparişliler,2,0,0.0,229.64,Japonya
+Riskteki değerliler,1,0,0.0,1090.5475,Japonya
+Uykudakiler,2,0,0.0,143.04,Japonya
+Net cirosu sıfır veya eksi,0,0,,17.55,Japonya
+Tek siparişliler,1,0,0.0,,Kore
+Net cirosu sıfır veya eksi,1,0,0.0,,Kore
+Riskteki değerliler,0,0,,1693.88,Lübnan
+Şampiyonlar,1,0,0.0,,Litvanya
+Şampiyonlar,0,0,,291.2725,Malta
+Riskteki değerliler,1,0,0.0,,Malta
+Uykudakiler,0,0,,905.5,Malta
+Şampiyonlar,3,1,0.33333333,3641.806,Hollanda
+Sadıklar,1,0,0.0,233.8522,Hollanda
+Gelişenler,2,2,1.0,139.5533,Hollanda
+Tek siparişliler,3,0,0.0,76.85,Hollanda
+Riskteki değerliler,5,0,0.0,,Hollanda
+Uykudakiler,8,0,0.0,346.25,Hollanda
+Uykudakiler,1,0,0.0,,Nijerya
+Şampiyonlar,1,0,0.0,1367.421,Norveç
+Sadıklar,0,0,,605.42,Norveç
+Gelişenler,1,0,0.0,,Norveç
+Tek siparişliler,1,0,0.0,216.4,Norveç
+Riskteki değerliler,0,0,,4366.78,Norveç
+Uykudakiler,0,0,,361.705,Norveç
+Şampiyonlar,1,1,1.0,,Polonya
+Sadıklar,0,0,,420.7525,Polonya
+Gelişenler,1,0,0.0,,Polonya
+Uykudakiler,0,0,,279.5767,Polonya
+Şampiyonlar,1,1,1.0,537.9304,Portekiz
+Sadıklar,2,2,1.0,837.99,Portekiz
+Gelişenler,4,1,0.25,303.665,Portekiz
+Tek siparişliler,0,0,,529.79,Portekiz
+Riskteki değerliler,2,0,0.0,1395.795,Portekiz
+Uykudakiler,7,1,0.14285714,371.3614,Portekiz
+Tek siparişliler,0,0,,1002.31,Güney Afrika
+Uykudakiler,1,0,0.0,,Güney Afrika
+Uykudakiler,0,0,,145.92,Suudi Arabistan
+Sadıklar,0,0,,2280.0975,Singapur
+Riskteki değerliler,1,1,1.0,,Singapur
+Şampiyonlar,2,2,1.0,1093.6128,İspanya
+Sadıklar,1,0,0.0,376.1153,İspanya
+Gelişenler,4,2,0.5,314.75,İspanya
+Tek siparişliler,2,0,0.0,253.512,İspanya
+Riskteki değerliler,3,3,1.0,569.7867,İspanya
+Uykudakiler,8,0,0.0,277.8791,İspanya
+Net cirosu sıfır veya eksi,0,0,,3528.34,İspanya
+Şampiyonlar,1,1,1.0,1328.6996,İsveç
+Sadıklar,3,2,0.66666667,,İsveç
+Gelişenler,0,0,,252.53,İsveç
+Tek siparişliler,3,0,0.0,511.69,İsveç
+Riskteki değerliler,2,0,0.0,,İsveç
+Uykudakiler,6,0,0.0,261.9533,İsveç
+Şampiyonlar,2,2,1.0,1799.104,İsviçre
+Sadıklar,4,1,0.25,667.7488,İsviçre
+Gelişenler,2,0,0.0,212.635,İsviçre
+Tek siparişliler,1,0,0.0,2379.965,İsviçre
+Riskteki değerliler,3,1,0.33333333,1363.3933,İsviçre
+Uykudakiler,2,1,0.5,345.3073,İsviçre
+Riskteki değerliler,1,0,0.0,,Tayland
+Sadıklar,1,0,0.0,673.485,ABD
+Riskteki değerliler,1,0,0.0,,ABD
+Uykudakiler,2,0,0.0,383.95,ABD
+Net cirosu sıfır veya eksi,1,0,0.0,924.735,ABD
+Sadıklar,1,0,0.0,,Birleşik Arap Emirlikleri
+Tek siparişliler,1,0,0.0,,Birleşik Arap Emirlikleri
+Riskteki değerliler,1,0,0.0,975.54,Birleşik Arap Emirlikleri
+Uykudakiler,1,0,0.0,889.24,Birleşik Arap Emirlikleri
+Şampiyonlar,811,445,0.5487053,487.9158,Birleşik Krallık
+Sadıklar,535,161,0.30093458,403.8988,Birleşik Krallık
+Gelişenler,513,88,0.17153996,223.7998,Birleşik Krallık
+Tek siparişliler,476,48,0.10084034,324.3869,Birleşik Krallık
+Riskteki değerliler,365,71,0.19452055,458.7558,Birleşik Krallık
+Uykudakiler,1184,74,0.0625,246.4994,Birleşik Krallık
+Net cirosu sıfır veya eksi,30,2,0.06666667,181.2764,Birleşik Krallık
+Tek siparişliler,1,0,0.0,,Belirtilmemiş
+Riskteki değerliler,1,0,0.0,519.23,Belirtilmemiş
+Uykudakiler,2,0,0.0,271.435,Belirtilmemiş
+Uykudakiler,1,0,0.0,,Batı Hint Adaları

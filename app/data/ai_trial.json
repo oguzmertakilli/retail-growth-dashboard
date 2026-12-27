@@ -1,0 +1,16 @@
+{
+ "answerable": 7,
+ "right_tool": 6,
+ "right_answer": 5,
+ "hidden": 0,
+ "refusals": 5,
+ "right_refusal": 5,
+ "second": {
+  "questions": 6,
+  "right": 6,
+  "wrong_inputs": 0,
+  "date": "2026-12-27"
+ },
+ "date": "2026-12-27",
+ "model": "gemini-3.5-flash-lite"
+}

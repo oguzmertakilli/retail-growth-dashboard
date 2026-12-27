@@ -1,0 +1,72 @@
+[
+ {
+  "question": "Son 12 ayda ciro nasıl gitti?",
+  "calls": [
+   {
+    "name": "ciro_ozeti",
+    "args": {}
+   }
+  ],
+  "answer": "Net ciro £9,34 milyon oldu, geçen yıla göre %1,5 arttı. Sipariş sayısı %4,0 azaldı, sepet ortalaması %5,9 arttı. Yani artış daha çok siparişten değil, daha büyük sepetlerden geliyor."
+ },
+ {
+  "question": "İrlanda neden geride kaldı?",
+  "calls": [
+   {
+    "name": "ciro_ozeti",
+    "args": {
+     "ulke": "İrlanda"
+    }
+   }
+  ],
+  "answer": "İrlanda'nın cirosu geçen yıla göre %26,1 azalarak £254 bin oldu. Toplam farkın %52,8 kadarı tek haftadan geliyor: 3 Ocak 2011 haftasında ciro £25, karşılaştırma haftasında £47.507 idi. Son 12 tam haftada ise düşüşün %55,6 kadarı tek bir müşteriden geldi. Bu, farkın nereden geldiğini gösterir; nedenini bu veriden bilemeyiz."
+ },
+ {
+  "question": "Hangi ürünler beklentinin en çok gerisinde?",
+  "calls": [
+   {
+    "name": "siralama",
+    "args": {
+     "tur": "ürün",
+     "sira": "geride kalan"
+    }
+   }
+  ],
+  "answer": "Son 12 ayda beklentinin en çok gerisinde kalan ürün White hanging heart t-light holder: £55,0 bin geride. Ardından Red retrospot cake stand (£23,8 bin) ve Tea time cake stand in gift box (£23,6 bin) geliyor. Stok bilgisi veride yok; ürün tükenmiş de olabilir."
+ },
+ {
+  "question": "Önümüzdeki 6 haftada ne kadar ciro bekleyelim?",
+  "calls": [
+   {
+    "name": "tahmin",
+    "args": {}
+   }
+  ],
+  "answer": "9 Aralık 2011 - 19 Ocak 2012 için beklenen ciro £844 bin. Gerçek sonuç kabaca 10 seferin 8'inde £699 bin - £1,2 milyon aralığına düşer. Ciro Noel'e doğru azalıyor. Planı tek güne değil, toplama göre yapın."
+ },
+ {
+  "question": "En değerli müşteriler cironun ne kadarı?",
+  "calls": [
+   {
+    "name": "segment",
+    "args": {
+     "segment": "Şampiyonlar"
+    }
+   }
+  ],
+  "answer": "Şampiyonlar, müşterilerin %20,4 kadarı ama cironun %65,9 kadarını getiriyor. 875 müşteri toplam £5,23 milyon harcadı. Geçen yıl bu segmentteki 867 müşterinin 436 tanesi aynı segmentte kaldı, 48 tanesi son 12 ayda hiç sipariş vermedi."
+ },
+ {
+  "question": "Riskteki müşterilere %10 indirim kazandırır mı?",
+  "calls": [
+   {
+    "name": "kampanya_hesabi",
+    "args": {
+     "segment": "Riskteki değerliler",
+     "indirim": 10
+    }
+   }
+  ],
+  "answer": "Örnek varsayımlarla hayır: kampanya £6.527 ek ciro getirir ama £1.090 zarar eder. En büyük neden, zaten dönecek 81 müşteriye verilen indirim (£2.650). Başabaş için müşterilerin %7,8 kadarının yalnızca kampanya sayesinde dönmesi gerekir. Ek dönüş oranı, marj ve iletişim maliyeti varsayımdır; kendi değerlerinizle deneyin."
+ }
+]

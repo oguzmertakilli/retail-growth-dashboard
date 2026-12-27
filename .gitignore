@@ -1,0 +1,21 @@
+# Gizli bilgiler
+.env
+.streamlit/secrets.toml
+
+# Veri ve üretilen raporlar
+/data/
+
+# Yerel çalışma dosyaları
+/docs/
+.claude/
+.agents/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store

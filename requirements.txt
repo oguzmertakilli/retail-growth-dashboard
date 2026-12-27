@@ -1,0 +1,7 @@
+# Panelin ihtiyacı (Python 3.11). Analiz ve test paketleri: requirements-dev.txt
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.4.6
+pyarrow==26.0.1
+plotly==7.3.0
+google-genai==3.12.0

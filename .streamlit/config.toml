@@ -1,0 +1,16 @@
+# Panelin bütün renkleri burada. app/ui.py grafik renklerini de buradan okur.
+[theme]
+base = "light"
+primaryColor = "#0f6b3f"            # vurgu: koyu yeşil
+orangeColor = "#c65d07"             # uyarı
+greenColor = "#0f6b3f"
+grayColor = "#8b9199"               # karşılaştırma
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f6f4"
+textColor = "#1f2925"
+
+[client]
+toolbarMode = "viewer"            # geliştirici düğmelerini gizler
+
+[browser]
+gatherUsageStats = false

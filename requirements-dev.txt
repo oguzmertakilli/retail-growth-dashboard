@@ -1,0 +1,5 @@
+# Ham veriden yeniden hesaplama ve testler
+-r requirements.txt
+openpyxl==3.1.5
+statsmodels==0.15.0
+pytest==9.2.0

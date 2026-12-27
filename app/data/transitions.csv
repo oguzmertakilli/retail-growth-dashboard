@@ -1,0 +1,62 @@
+from,to,customers,lost
+Gelişenler,2. yılda yok,170,170
+Gelişenler,Gelişenler,68,0
+Gelişenler,Net cirosu sıfır veya eksi,8,7
+Gelişenler,Riskteki değerliler,22,0
+Gelişenler,Sadıklar,35,0
+Gelişenler,Tek siparişliler,59,0
+Gelişenler,Uykudakiler,141,0
+Gelişenler,Şampiyonlar,45,0
+Net cirosu sıfır veya eksi,2. yılda yok,25,7
+Net cirosu sıfır veya eksi,Gelişenler,1,0
+Net cirosu sıfır veya eksi,Riskteki değerliler,2,0
+Net cirosu sıfır veya eksi,Sadıklar,1,0
+Net cirosu sıfır veya eksi,Tek siparişliler,1,0
+Net cirosu sıfır veya eksi,Uykudakiler,3,0
+Riskteki değerliler,2. yılda yok,148,148
+Riskteki değerliler,Gelişenler,14,0
+Riskteki değerliler,Net cirosu sıfır veya eksi,3,1
+Riskteki değerliler,Riskteki değerliler,69,0
+Riskteki değerliler,Sadıklar,39,0
+Riskteki değerliler,Tek siparişliler,19,0
+Riskteki değerliler,Uykudakiler,71,0
+Riskteki değerliler,Şampiyonlar,50,0
+Sadıklar,2. yılda yok,123,123
+Sadıklar,Gelişenler,49,0
+Sadıklar,Net cirosu sıfır veya eksi,4,1
+Sadıklar,Riskteki değerliler,62,0
+Sadıklar,Sadıklar,104,0
+Sadıklar,Tek siparişliler,23,0
+Sadıklar,Uykudakiler,120,0
+Sadıklar,Şampiyonlar,108,0
+Tek siparişliler,2. yılda yok,261,261
+Tek siparişliler,Gelişenler,52,0
+Tek siparişliler,Net cirosu sıfır veya eksi,10,10
+Tek siparişliler,Riskteki değerliler,17,0
+Tek siparişliler,Sadıklar,25,0
+Tek siparişliler,Tek siparişliler,56,0
+Tek siparişliler,Uykudakiler,79,0
+Tek siparişliler,Şampiyonlar,18,0
+Uykudakiler,2. yılda yok,765,765
+Uykudakiler,Gelişenler,68,0
+Uykudakiler,Net cirosu sıfır veya eksi,2,2
+Uykudakiler,Riskteki değerliler,37,0
+Uykudakiler,Sadıklar,36,0
+Uykudakiler,Tek siparişliler,70,0
+Uykudakiler,Uykudakiler,266,0
+Uykudakiler,Şampiyonlar,27,0
+Yeni gelen,Gelişenler,245,0
+Yeni gelen,Net cirosu sıfır veya eksi,9,0
+Yeni gelen,Riskteki değerliler,105,0
+Yeni gelen,Sadıklar,181,0
+Yeni gelen,Tek siparişliler,287,0
+Yeni gelen,Uykudakiler,560,0
+Yeni gelen,Şampiyonlar,191,0
+Şampiyonlar,2. yılda yok,45,45
+Şampiyonlar,Gelişenler,51,0
+Şampiyonlar,Net cirosu sıfır veya eksi,4,3
+Şampiyonlar,Riskteki değerliler,84,0
+Şampiyonlar,Sadıklar,144,0
+Şampiyonlar,Tek siparişliler,22,0
+Şampiyonlar,Uykudakiler,81,0
+Şampiyonlar,Şampiyonlar,436,0

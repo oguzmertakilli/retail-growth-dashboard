@@ -1,0 +1,15 @@
+model,wape,wape_fold1,wape_without_fold1,total_error_fold1,total_error_mean_abs,bias,passes_all,passes_fold1,decision
+a) Geçen hafta,0.4348713,0.76471779,0.40265886,0.71677298,0.22591465,1696.7891,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+b) 4 hafta medyanı,0.35550112,0.82095191,0.31004572,0.77751527,0.23129737,-3244.7625,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+c) Geçen yıl x oran,0.34765592,0.48592627,0.33415259,0.0957124,0.09636881,65.4763,False,True,"Seçildi, ana tahmin: Fold 1'de ve dönem toplamında en iyi, açıklaması basit"
+"Trendsiz, ham",0.3433104,0.83118108,0.29566549,0.7836901,0.22393961,703.0313,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"Trendsiz, üst sınır",0.3415822,0.83126352,0.29376047,0.783889,0.2201219,624.0736,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"Trendsiz, log",0.3406145,0.78736008,0.29698582,0.73126143,0.21193309,-1311.3534,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"Damped, ham",0.34012639,0.82957277,0.2923276,0.78166287,0.21774016,423.5491,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"Damped, üst sınır",0.3385169,0.82965536,0.29055287,0.78185925,0.21420797,350.635,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"Damped, log",0.33865826,0.78482096,0.2950865,0.72792482,0.20869795,-1589.8601,True,False,Seçilmedi: Fold 1 koşulunda kaldı
+"SARIMA (0,1,1)(0,1,1,6)",0.35452902,0.86680537,0.30450068,0.82458717,0.24783296,1144.9523,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+"SARIMA (1,0,1)(0,1,1,6)",0.35522767,0.7623431,0.31546923,0.70130619,0.21846631,282.3999,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+"SARIMA (1,1,1)(0,1,1,6)",0.35403772,0.87705733,0.30296021,0.83677016,0.2466618,1102.1097,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+X1: Fourier,0.35939522,0.60950402,0.33496987,0.49883709,0.23352579,1867.4138,False,False,Seçilmedi: genel WAPE ve Fold 1 koşulunda kaldı
+X2: sezon işaretleri,0.29007476,0.58039249,0.26172265,0.48330683,0.13993624,874.4931,True,False,"Alternatif senaryo: genelde en iyi, Fold 1 koşulunda kaldı"
