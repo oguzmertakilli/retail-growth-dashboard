@@ -2,7 +2,7 @@
 
 Bir e-ticaret yöneticisinin ciroyu, 6 haftalık tahmini ve müşteri kaybını tek yerde görüp karar verebildiği, gerçek satış verisiyle çalışan Streamlit paneli.
 
-**Canlı demo:** yakında <!-- Yayınlanınca bağlantıyı buraya yaz: [Paneli aç](https://...streamlit.app) -->
+**Canlı demo:** https://retail-growth-dashboard.streamlit.app/
 
 ![Genel Bakış: ciro, sipariş, sepet, iptal oranı ve önce bakılacak üç konu](assets/genel_bakis.png)
 
